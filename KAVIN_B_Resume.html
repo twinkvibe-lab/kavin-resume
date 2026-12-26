@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavin B — Resume</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Times New Roman", Georgia, serif;
+      background: #f3f4f6;
+      color: #000000;
+      line-height: 1.35;
+      padding: 24px 16px;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .btn {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #111827;
+      color: #ffffff;
+      border: none;
+      padding: 9px 16px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #374151;
+    }
+
+    .resume {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 38px 46px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+
+    .contact {
+      font-size: 12.5px;
+      color: #111827;
+    }
+
+    .contact a {
+      color: #000000;
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      border-bottom: 1px solid #000000;
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 13px;
+    }
+
+    .bold {
+      font-weight: 700;
+    }
+
+    .italic {
+      font-style: italic;
+    }
+
+    .item {
+      margin-bottom: 8px;
+    }
+
+    .sub-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 12.5px;
+      margin-bottom: 2px;
+    }
+
+    ul {
+      padding-left: 18px;
+      font-size: 12.5px;
+    }
+
+    li {
+      margin-bottom: 2.5px;
+    }
+
+    .skills-block {
+      font-size: 12.5px;
+    }
+
+    .skills-block p {
+      margin-bottom: 2px;
+    }
+
+    a.inline {
+      color: #000000;
+      text-decoration: underline;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .toolbar {
+        display: none;
+      }
+      .resume {
+        box-shadow: none;
+        padding: 24px 32px;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button class="btn" onclick="window.print()">Download / Save as PDF</button>
+  </div>
+
+  <div class="resume">
+    <header>
+      <h1>KAVIN B</h1>
+      <div class="contact">
+        Karur, Tamil Nadu, India &bull; +91 7010468001 &bull;
+        <a href="mailto:velv51808@gmail.com">velv51808@gmail.com</a> &bull;
+        <a href="https://github.com/twinkvibe-lab" target="_blank">github.com/twinkvibe-lab</a> &bull;
+        <a href="https://www.linkedin.com/in/kavin-b-612215394/" target="_blank">linkedin.com/in/kavin-b-612215394</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="row">
+          <span class="bold">Dhanalakshmi Srinivasan University, Trichy</span>
+          <span>Expected May 2029</span>
+        </div>
+        <div class="sub-row">
+          <span class="italic">Bachelor of Technology in Information Technology (2nd Year)</span>
+          <span>CGPA: 7.81 / 10.0</span>
+        </div>
+      </div>
+      <div class="item">
+        <div class="row">
+          <span class="bold">Tamil Nadu State Board</span>
+          <span>2025</span>
+        </div>
+        <div class="sub-row">
+          <span class="italic">Higher Secondary Education (Class XII)</span>
+          <span></span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-block">
+        <p><span class="bold">Web Technologies:</span> HTML5, CSS3, JavaScript, Responsive Web Design, GitHub Pages</p>
+        <p><span class="bold">AI &amp; Developer Tools:</span> Prompt Engineering, AI-Assisted Web Development, Git &amp; GitHub</p>
+        <p><span class="bold">Languages:</span> English (Fluent), Tamil (Fluent)</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="item">
+        <div class="row">
+          <span><span class="bold">KTOOLS – Free AI Tools Directory</span> | <span class="italic">HTML, CSS, JavaScript, GitHub Pages</span></span>
+          <span><a class="inline" href="https://twinkvibe-lab.github.io/katools/" target="_blank">Live Demo</a></span>
+        </div>
+        <ul>
+          <li>Built and deployed a centralized AI tools directory using HTML, CSS, and JavaScript, enabling students to discover and access free AI platforms from a single interface.</li>
+          <li>Structured categorized tool listings with direct official links, reducing search friction and improving resource discoverability for independent learners.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="row">
+          <span><span class="bold">SKILLCERT – Free Certification Discovery Platform</span> | <span class="italic">HTML, CSS, JavaScript, GitHub Pages</span></span>
+          <span><a class="inline" href="https://twinkvibe-lab.github.io/skillcerts/" target="_blank">Live Demo</a></span>
+        </div>
+        <ul>
+          <li>Engineered a web platform aggregating free online courses and certification opportunities from industry providers including HP and Google.</li>
+          <li>Designed a clean, responsive UI to help students filter and explore verified learning pathways for technical skill development.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience &amp; Hackathons</h2>
+      <div class="item">
+        <div class="row">
+          <span class="bold">Hackathon Participant – Recycling Website Project</span>
+          <span>2026</span>
+        </div>
+        <ul>
+          <li>Collaborated in a recycling-themed hackathon to design and prototype a web application concept promoting sustainable recycling practices.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <ul>
+        <li><span class="bold">Getting Started with Cybersecurity</span> — IBM SkillsBuild (Dec 2026) | <a class="inline" href="https://www.credly.com/badges/c55d2abe-6ee4-4f92-98c3-98d75504a7c1" target="_blank">Verify Credly Badge</a></li>
+        <li><span class="bold">Describe Cloud Computing</span> — Microsoft Learn (Dec 2026)</li>
+        <li><span class="bold">AI for Beginners</span> — HP LIFE / HP Foundation (Dec 2026)</li>
+        <li><span class="bold">Introduction to Generative AI – Art of the Possible</span> — Digital Course (Dec 2026)</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
